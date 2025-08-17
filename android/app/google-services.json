@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "939119114038",
+    "project_id": "alimentationzone-appp",
+    "storage_bucket": "alimentationzone-appp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:939119114038:android:3440a12648340422902597",
+        "android_client_info": {
+          "package_name": "com.lightuponlight.algebrebank"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC51Z6PJ-l3VVqw98pJBg2qF3N0-zbsVNY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
